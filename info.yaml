@@ -1,0 +1,63 @@
+data_path: '/home/hnazneen/copy/minimal/data_ONLINE'
+results_path: '/home/hnazneen/copy/minimal/results_ONLINE'
+
+out_paths:
+  data: '/home/hnazneen/copy/minimal/data_{}/'
+  results: '/home/hnazneen/copy/minimal/results_{}/'
+
+xe_pmts: 
+  - 10
+  - 12
+  - 19 
+  - 33
+  - 60
+  - 74
+  - 139
+  - 170
+  - 175
+  - 209
+  - 216
+  - 239
+  - 296
+  - 300
+  - 337
+  - 450
+  - 486
+n2_pmts:
+  - 67
+  - 89
+  - 337
+  - 410
+  - 416
+  - 486
+excluded_xe: []
+excluded_n2: 
+  - 121
+  - 291
+  - 313
+  - 442
+  - 461
+excluded_other:
+  - 28
+  - 144
+  - 338
+  - 405
+off_:
+  - 108
+  - 156
+  - 164
+  - 177
+  - 350
+  - 352
+  - 354
+  - 362
+  - 386
+  - 393
+  - 427
+poly_pmts:
+  - 108
+  - 337
+  - 410
+exp_pmts:
+  - 67
+  

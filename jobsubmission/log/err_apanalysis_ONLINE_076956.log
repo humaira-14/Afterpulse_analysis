@@ -1,0 +1,170 @@
+INFO:    Converting SIF file to temporary sandbox...
+WARNING: While bind mounting '/project:/project': destination is already in the mount point list
+*** Detector definition message ***
+You are currently using the default XENON10 template detector.
+
+/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/straxen/url_config.py:743: UserWarning: From straxen version 2.1.0 onward, URLConfig parameterswill be sorted alphabetically before being passed to the plugins, this will change the lineage hash for non-sorted URLs. To load data processed with non-sorted URLs, you will need to use an older version.
+  warnings.warn(
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/apfunctions.py:222: RuntimeWarning: invalid value encountered in divide
+  return np.sum( (ydata - expgausexp_combined(xdata, kl, kr, mu, sig, N, offset))**2 / expgausexp_combined(xdata, kl, kr, mu, sig, N, offset) )
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:216: RuntimeWarning: invalid value encountered in scalar divide
+  ap = Nap/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:217: RuntimeWarning: invalid value encountered in scalar divide
+  ap_err = np.sqrt( (Nap_err/Nap)**2 + (np.sqrt(PE)/PE)**2 ) * ap
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:139: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:682: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py:683: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100 #PE is total pulse area at tdelay=0
+INFO:    Cleaning up image...

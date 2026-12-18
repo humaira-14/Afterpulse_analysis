@@ -1,0 +1,8 @@
+INFO:    Converting SIF file to temporary sandbox...
+WARNING: While bind mounting '/project:/project': destination is already in the mount point list
+*** Detector definition message ***
+You are currently using the default XENON10 template detector.
+
+/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/straxen/url_config.py:743: UserWarning: From straxen version 2.1.0 onward, URLConfig parameterswill be sorted alphabetically before being passed to the plugins, this will change the lineage hash for non-sorted URLs. To load data processed with non-sorted URLs, you will need to use an older version.
+  warnings.warn(
+INFO:    Cleaning up image...

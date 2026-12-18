@@ -1,0 +1,18 @@
+# Raw data: too large for GitHub, kept locally only
+data_ONLINE/
+data_v18
+
+# Jupyter autosave copies and lock files
+.ipynb_checkpoints/
+.~*
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Plots: kept locally only
+plots/
+plots_new/
+plots_new_v0/
+plots_thesis_AP/
+gifs/

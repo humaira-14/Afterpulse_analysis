@@ -1,0 +1,19 @@
+Run IDs: 090840 090729 090539
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes, so we will add the following rucio local path: /project/lgrandi/rucio/
+Received token, the token is valid for 3 hrs.
+ from 26.11. 16:22:39 UTC
+ till 26.11. 19:22:39 UTC
+We will automatically refresh the token for you :). Have a nice day and a fruitful analysis!
+Starting run_metadata for 090840
+Finished run_metadata
+Run start date: 20261103
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_090840.npy
+Starting run_metadata for 090729
+Finished run_metadata
+Run start date: 20261030
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_090729.npy
+Starting run_metadata for 090539
+Finished run_metadata
+Run start date: 20261026
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_090539.npy
+Finished with exit code 0

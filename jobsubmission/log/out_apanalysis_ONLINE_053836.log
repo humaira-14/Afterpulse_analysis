@@ -1,0 +1,17 @@
+loading singularity module
+starting execution
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes,so we will add the following rucio local path:  /project/lgrandi/rucio/
+Host midway2-0110.rcc.local
+ module version                                                                             path  git
+ python  3.9.17                          /opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/bin/python None
+  strax   1.5.2   /opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax None
+straxen   2.1.1 /opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/straxen None
+  cutax  1.15.1                               /dali/lgrandi/xenonnt/software/cutax/v1.15.1/cutax None
+Received token, the token is valid for 3 hrs.
+ from 01.09. 13:38:37 UTC
+ till 01.09. 16:38:37 UTC
+We will automatically refresh the token for you :). Have a nice day and a fruitful analysis!
+Data outpath for run 053836: /project2/lgrandi/flehmke/afterpulses/data_ONLINE/20230901_run053836/
+Results outpath for run 053836: /project2/lgrandi/flehmke/afterpulses/results_ONLINE/20230901_run053836/
+Loading data
+Done!

@@ -1,0 +1,3 @@
+Run IDs: 090939 090840 090729 090539
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes, so we will add the following rucio local path: /project/lgrandi/rucio/
+Done!

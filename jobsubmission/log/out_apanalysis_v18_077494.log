@@ -1,0 +1,1337 @@
+starting execution
+Host midway3-0050.rcc.local
+ module version                                                                                  path  git
+ python  3.11.8                           /opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/bin/python None
+  strax   2.2.1   /opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax None
+straxen   3.2.3 /opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/straxen None
+  cutax   2.3.1                                 /project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax None
+Using HV values from /home/hnazneen/copy/minimal/HV_files/hv_values_077494.npy
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes, so we will add the following rucio local path: /project/lgrandi/rucio/
+Starting run_metadata
+Finished run_metadata
+Data outpath for run 077494: /home/hnazneen/copy/minimal/data_v18/20260126_run077494/
+Results outpath for run 077494: /home/hnazneen/copy/minimal/results_v18/20260126_run077494/
+Overwrite mode! Existing directory /home/hnazneen/copy/minimal/data_v18/20260126_run077494/ is being overwritten
+Loading data
+finished loading data
+*** start analysing channel 0 ***
+ finished HV loading 
+*** start analysing channel 1 ***
+ finished HV loading 
+*** start analysing channel 2 ***
+ finished HV loading 
+*** start analysing channel 3 ***
+ finished HV loading 
+*** start analysing channel 4 ***
+ finished HV loading 
+*** start analysing channel 5 ***
+ finished HV loading 
+*** start analysing channel 6 ***
+ finished HV loading 
+*** start analysing channel 7 ***
+ finished HV loading 
+*** start analysing channel 8 ***
+ finished HV loading 
+*** start analysing channel 9 ***
+ finished HV loading 
+*** start analysing channel 10 ***
+ finished HV loading 
+*** start analysing channel 11 ***
+ finished HV loading 
+*** start analysing channel 12 ***
+ finished HV loading 
+*** start analysing channel 13 ***
+ finished HV loading 
+*** start analysing channel 14 ***
+ finished HV loading 
+*** start analysing channel 15 ***
+ finished HV loading 
+*** start analysing channel 16 ***
+ finished HV loading 
+*** start analysing channel 17 ***
+ finished HV loading 
+*** start analysing channel 18 ***
+ finished HV loading 
+*** start analysing channel 19 ***
+ finished HV loading 
+*** start analysing channel 20 ***
+ finished HV loading 
+*** start analysing channel 21 ***
+ finished HV loading 
+*** start analysing channel 22 ***
+ finished HV loading 
+*** start analysing channel 23 ***
+ finished HV loading 
+*** start analysing channel 24 ***
+ finished HV loading 
+*** start analysing channel 25 ***
+ finished HV loading 
+*** start analysing channel 26 ***
+ finished HV loading 
+*** start analysing channel 27 ***
+ finished HV loading 
+*** start analysing channel 28 ***
+ finished HV loading 
+*** start analysing channel 29 ***
+ finished HV loading 
+*** start analysing channel 30 ***
+ finished HV loading 
+*** start analysing channel 31 ***
+ finished HV loading 
+*** start analysing channel 32 ***
+ finished HV loading 
+*** start analysing channel 33 ***
+ finished HV loading 
+*** start analysing channel 34 ***
+ finished HV loading 
+*** start analysing channel 35 ***
+ finished HV loading 
+*** start analysing channel 36 ***
+ finished HV loading 
+*** start analysing channel 37 ***
+ finished HV loading 
+*** start analysing channel 38 ***
+ finished HV loading 
+*** start analysing channel 39 ***
+ finished HV loading 
+*** start analysing channel 40 ***
+ finished HV loading 
+*** start analysing channel 41 ***
+ finished HV loading 
+*** start analysing channel 42 ***
+ finished HV loading 
+*** start analysing channel 43 ***
+ finished HV loading 
+*** start analysing channel 44 ***
+ finished HV loading 
+*** start analysing channel 45 ***
+ finished HV loading 
+*** start analysing channel 46 ***
+ finished HV loading 
+*** start analysing channel 47 ***
+ finished HV loading 
+*** start analysing channel 48 ***
+ finished HV loading 
+*** start analysing channel 49 ***
+ finished HV loading 
+*** start analysing channel 50 ***
+ finished HV loading 
+*** start analysing channel 51 ***
+ finished HV loading 
+*** start analysing channel 52 ***
+ finished HV loading 
+*** start analysing channel 53 ***
+ finished HV loading 
+*** start analysing channel 54 ***
+ finished HV loading 
+*** start analysing channel 55 ***
+ finished HV loading 
+*** start analysing channel 56 ***
+ finished HV loading 
+*** start analysing channel 57 ***
+ finished HV loading 
+*** start analysing channel 58 ***
+ finished HV loading 
+*** start analysing channel 59 ***
+ finished HV loading 
+*** start analysing channel 60 ***
+ finished HV loading 
+*** start analysing channel 61 ***
+ finished HV loading 
+*** start analysing channel 62 ***
+ finished HV loading 
+*** start analysing channel 63 ***
+ finished HV loading 
+*** start analysing channel 64 ***
+ finished HV loading 
+*** start analysing channel 65 ***
+ finished HV loading 
+*** start analysing channel 66 ***
+ finished HV loading 
+*** start analysing channel 67 ***
+ finished HV loading 
+*** start analysing channel 68 ***
+ finished HV loading 
+*** start analysing channel 69 ***
+ finished HV loading 
+*** start analysing channel 70 ***
+ finished HV loading 
+*** start analysing channel 71 ***
+ finished HV loading 
+*** start analysing channel 72 ***
+ finished HV loading 
+*** start analysing channel 73 ***
+ finished HV loading 
+*** start analysing channel 74 ***
+ finished HV loading 
+*** start analysing channel 75 ***
+ finished HV loading 
+*** start analysing channel 76 ***
+ finished HV loading 
+*** start analysing channel 77 ***
+ finished HV loading 
+*** start analysing channel 78 ***
+ finished HV loading 
+*** start analysing channel 79 ***
+ finished HV loading 
+*** start analysing channel 80 ***
+ finished HV loading 
+*** start analysing channel 81 ***
+ finished HV loading 
+*** start analysing channel 82 ***
+ finished HV loading 
+*** start analysing channel 83 ***
+ finished HV loading 
+*** start analysing channel 84 ***
+ finished HV loading 
+*** start analysing channel 85 ***
+ finished HV loading 
+*** start analysing channel 86 ***
+ finished HV loading 
+*** start analysing channel 87 ***
+ finished HV loading 
+*** start analysing channel 88 ***
+ finished HV loading 
+*** start analysing channel 89 ***
+ finished HV loading 
+*** start analysing channel 90 ***
+ finished HV loading 
+*** start analysing channel 91 ***
+ finished HV loading 
+*** start analysing channel 92 ***
+ finished HV loading 
+*** start analysing channel 93 ***
+ finished HV loading 
+*** start analysing channel 94 ***
+ finished HV loading 
+*** start analysing channel 95 ***
+ finished HV loading 
+*** start analysing channel 96 ***
+ finished HV loading 
+*** start analysing channel 97 ***
+ finished HV loading 
+*** start analysing channel 98 ***
+ finished HV loading 
+*** start analysing channel 99 ***
+ finished HV loading 
+*** start analysing channel 100 ***
+ finished HV loading 
+*** start analysing channel 101 ***
+ finished HV loading 
+*** start analysing channel 102 ***
+ finished HV loading 
+*** start analysing channel 103 ***
+ finished HV loading 
+*** start analysing channel 104 ***
+ finished HV loading 
+*** start analysing channel 105 ***
+ finished HV loading 
+*** start analysing channel 106 ***
+ finished HV loading 
+*** start analysing channel 107 ***
+ finished HV loading 
+*** start analysing channel 108 ***
+ finished HV loading 
+*** start analysing channel 109 ***
+ finished HV loading 
+*** start analysing channel 110 ***
+ finished HV loading 
+*** start analysing channel 111 ***
+ finished HV loading 
+*** start analysing channel 112 ***
+ finished HV loading 
+*** start analysing channel 113 ***
+ finished HV loading 
+*** start analysing channel 114 ***
+ finished HV loading 
+*** start analysing channel 115 ***
+ finished HV loading 
+*** start analysing channel 116 ***
+ finished HV loading 
+*** start analysing channel 117 ***
+ finished HV loading 
+*** start analysing channel 118 ***
+ finished HV loading 
+*** start analysing channel 119 ***
+ finished HV loading 
+*** start analysing channel 120 ***
+ finished HV loading 
+*** start analysing channel 121 ***
+ finished HV loading 
+*** start analysing channel 122 ***
+ finished HV loading 
+*** start analysing channel 123 ***
+ finished HV loading 
+*** start analysing channel 124 ***
+ finished HV loading 
+*** start analysing channel 125 ***
+ finished HV loading 
+*** start analysing channel 126 ***
+ finished HV loading 
+*** start analysing channel 127 ***
+ finished HV loading 
+*** start analysing channel 128 ***
+ finished HV loading 
+*** start analysing channel 129 ***
+ finished HV loading 
+*** start analysing channel 130 ***
+ finished HV loading 
+*** start analysing channel 131 ***
+ finished HV loading 
+*** start analysing channel 132 ***
+ finished HV loading 
+*** start analysing channel 133 ***
+ finished HV loading 
+*** start analysing channel 134 ***
+ finished HV loading 
+*** start analysing channel 135 ***
+ finished HV loading 
+*** start analysing channel 136 ***
+ finished HV loading 
+*** start analysing channel 137 ***
+ finished HV loading 
+*** start analysing channel 138 ***
+ finished HV loading 
+*** start analysing channel 139 ***
+ finished HV loading 
+*** start analysing channel 140 ***
+ finished HV loading 
+*** start analysing channel 141 ***
+ finished HV loading 
+*** start analysing channel 142 ***
+ finished HV loading 
+*** start analysing channel 143 ***
+ finished HV loading 
+*** start analysing channel 144 ***
+ finished HV loading 
+*** start analysing channel 145 ***
+ finished HV loading 
+*** start analysing channel 146 ***
+ finished HV loading 
+*** start analysing channel 147 ***
+ finished HV loading 
+*** start analysing channel 148 ***
+ finished HV loading 
+*** start analysing channel 149 ***
+ finished HV loading 
+*** start analysing channel 150 ***
+ finished HV loading 
+*** start analysing channel 151 ***
+ finished HV loading 
+*** start analysing channel 152 ***
+ finished HV loading 
+*** start analysing channel 153 ***
+ finished HV loading 
+*** start analysing channel 154 ***
+ finished HV loading 
+*** start analysing channel 155 ***
+ finished HV loading 
+*** start analysing channel 156 ***
+ finished HV loading 
+*** start analysing channel 157 ***
+ finished HV loading 
+*** start analysing channel 158 ***
+ finished HV loading 
+*** start analysing channel 159 ***
+ finished HV loading 
+*** start analysing channel 160 ***
+ finished HV loading 
+*** start analysing channel 161 ***
+ finished HV loading 
+*** start analysing channel 162 ***
+ finished HV loading 
+*** start analysing channel 163 ***
+ finished HV loading 
+*** start analysing channel 164 ***
+ finished HV loading 
+*** start analysing channel 165 ***
+ finished HV loading 
+*** start analysing channel 166 ***
+ finished HV loading 
+*** start analysing channel 167 ***
+ finished HV loading 
+*** start analysing channel 168 ***
+ finished HV loading 
+*** start analysing channel 169 ***
+ finished HV loading 
+*** start analysing channel 170 ***
+ finished HV loading 
+*** start analysing channel 171 ***
+ finished HV loading 
+*** start analysing channel 172 ***
+ finished HV loading 
+*** start analysing channel 173 ***
+ finished HV loading 
+*** start analysing channel 174 ***
+ finished HV loading 
+*** start analysing channel 175 ***
+ finished HV loading 
+*** start analysing channel 176 ***
+ finished HV loading 
+*** start analysing channel 177 ***
+ finished HV loading 
+*** start analysing channel 178 ***
+ finished HV loading 
+*** start analysing channel 179 ***
+ finished HV loading 
+*** start analysing channel 180 ***
+ finished HV loading 
+*** start analysing channel 181 ***
+ finished HV loading 
+*** start analysing channel 182 ***
+ finished HV loading 
+*** start analysing channel 183 ***
+ finished HV loading 
+*** start analysing channel 184 ***
+ finished HV loading 
+*** start analysing channel 185 ***
+ finished HV loading 
+*** start analysing channel 186 ***
+ finished HV loading 
+*** start analysing channel 187 ***
+ finished HV loading 
+*** start analysing channel 188 ***
+ finished HV loading 
+*** start analysing channel 189 ***
+ finished HV loading 
+*** start analysing channel 190 ***
+ finished HV loading 
+*** start analysing channel 191 ***
+ finished HV loading 
+*** start analysing channel 192 ***
+ finished HV loading 
+*** start analysing channel 193 ***
+ finished HV loading 
+*** start analysing channel 194 ***
+ finished HV loading 
+*** start analysing channel 195 ***
+ finished HV loading 
+*** start analysing channel 196 ***
+ finished HV loading 
+*** start analysing channel 197 ***
+ finished HV loading 
+*** start analysing channel 198 ***
+ finished HV loading 
+*** start analysing channel 199 ***
+ finished HV loading 
+*** start analysing channel 200 ***
+ finished HV loading 
+*** start analysing channel 201 ***
+ finished HV loading 
+*** start analysing channel 202 ***
+ finished HV loading 
+*** start analysing channel 203 ***
+ finished HV loading 
+*** start analysing channel 204 ***
+ finished HV loading 
+*** start analysing channel 205 ***
+ finished HV loading 
+*** start analysing channel 206 ***
+ finished HV loading 
+*** start analysing channel 207 ***
+ finished HV loading 
+*** start analysing channel 208 ***
+ finished HV loading 
+*** start analysing channel 209 ***
+ finished HV loading 
+*** start analysing channel 210 ***
+ finished HV loading 
+*** start analysing channel 211 ***
+ finished HV loading 
+*** start analysing channel 212 ***
+ finished HV loading 
+*** start analysing channel 213 ***
+ finished HV loading 
+*** start analysing channel 214 ***
+ finished HV loading 
+*** start analysing channel 215 ***
+ finished HV loading 
+*** start analysing channel 216 ***
+ finished HV loading 
+*** start analysing channel 217 ***
+ finished HV loading 
+*** start analysing channel 218 ***
+ finished HV loading 
+*** start analysing channel 219 ***
+ finished HV loading 
+*** start analysing channel 220 ***
+ finished HV loading 
+*** start analysing channel 221 ***
+ finished HV loading 
+*** start analysing channel 222 ***
+ finished HV loading 
+*** start analysing channel 223 ***
+ finished HV loading 
+*** start analysing channel 224 ***
+ finished HV loading 
+*** start analysing channel 225 ***
+ finished HV loading 
+*** start analysing channel 226 ***
+ finished HV loading 
+*** start analysing channel 227 ***
+ finished HV loading 
+*** start analysing channel 228 ***
+ finished HV loading 
+*** start analysing channel 229 ***
+ finished HV loading 
+*** start analysing channel 230 ***
+ finished HV loading 
+*** start analysing channel 231 ***
+ finished HV loading 
+*** start analysing channel 232 ***
+ finished HV loading 
+*** start analysing channel 233 ***
+ finished HV loading 
+*** start analysing channel 234 ***
+ finished HV loading 
+*** start analysing channel 235 ***
+ finished HV loading 
+*** start analysing channel 236 ***
+ finished HV loading 
+*** start analysing channel 237 ***
+ finished HV loading 
+*** start analysing channel 238 ***
+ finished HV loading 
+*** start analysing channel 239 ***
+ finished HV loading 
+*** start analysing channel 240 ***
+ finished HV loading 
+*** start analysing channel 241 ***
+ finished HV loading 
+*** start analysing channel 242 ***
+ finished HV loading 
+*** start analysing channel 243 ***
+ finished HV loading 
+*** start analysing channel 244 ***
+ finished HV loading 
+*** start analysing channel 245 ***
+ finished HV loading 
+*** start analysing channel 246 ***
+ finished HV loading 
+*** start analysing channel 247 ***
+ finished HV loading 
+*** start analysing channel 248 ***
+ finished HV loading 
+*** start analysing channel 249 ***
+ finished HV loading 
+*** start analysing channel 250 ***
+ finished HV loading 
+*** start analysing channel 251 ***
+ finished HV loading 
+*** start analysing channel 252 ***
+ finished HV loading 
+*** start analysing channel 253 ***
+ finished HV loading 
+*** start analysing channel 254 ***
+ finished HV loading 
+*** start analysing channel 255 ***
+ finished HV loading 
+*** start analysing channel 256 ***
+ finished HV loading 
+*** start analysing channel 257 ***
+ finished HV loading 
+*** start analysing channel 258 ***
+ finished HV loading 
+*** start analysing channel 259 ***
+ finished HV loading 
+*** start analysing channel 260 ***
+ finished HV loading 
+*** start analysing channel 261 ***
+ finished HV loading 
+*** start analysing channel 262 ***
+ finished HV loading 
+*** start analysing channel 263 ***
+ finished HV loading 
+*** start analysing channel 264 ***
+ finished HV loading 
+*** start analysing channel 265 ***
+ finished HV loading 
+*** start analysing channel 266 ***
+ finished HV loading 
+*** start analysing channel 267 ***
+ finished HV loading 
+*** start analysing channel 268 ***
+ finished HV loading 
+*** start analysing channel 269 ***
+ finished HV loading 
+*** start analysing channel 270 ***
+ finished HV loading 
+*** start analysing channel 271 ***
+ finished HV loading 
+*** start analysing channel 272 ***
+ finished HV loading 
+*** start analysing channel 273 ***
+ finished HV loading 
+*** start analysing channel 274 ***
+ finished HV loading 
+*** start analysing channel 275 ***
+ finished HV loading 
+*** start analysing channel 276 ***
+ finished HV loading 
+*** start analysing channel 277 ***
+ finished HV loading 
+*** start analysing channel 278 ***
+ finished HV loading 
+*** start analysing channel 279 ***
+ finished HV loading 
+*** start analysing channel 280 ***
+ finished HV loading 
+*** start analysing channel 281 ***
+ finished HV loading 
+*** start analysing channel 282 ***
+ finished HV loading 
+*** start analysing channel 283 ***
+ finished HV loading 
+*** start analysing channel 284 ***
+ finished HV loading 
+*** start analysing channel 285 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   4.81    │   0.11    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   1.82    │   0.15    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │     3     │     4     │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │   2.58    │   0.25    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │    2.3    │    1.6    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.70    │   0.04    │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   0.687   │   0.029   │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │   0.510   │   0.005   │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.012   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.011   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   102.1   │    0.7    │            │            │ 89.6339 │ 109.634 │       │
+│ 11│ mu1    │  107.53   │   0.11    │            │            │ 96.5131 │ 116.513 │       │
+│ 12│ mu2    │  109.38   │   0.32    │            │            │ 109.085 │ 129.085 │       │
+│ 13│ mu3    │   141.9   │    0.4    │            │            │ 130.904 │ 150.904 │       │
+│ 14│ mu4    │   174.5   │    1.3    │            │            │ 158.412 │ 178.412 │       │
+│ 15│ sig0   │   5.37    │   0.27    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   4.77    │   0.14    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │    2.5    │    1.4    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.96    │   0.06    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.996   │   0.008   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │    500    │    90     │            │            │    0    │  2642   │       │
+│ 21│ N1     │  2.23e3   │  0.09e3   │            │            │    0    │  2642   │       │
+│ 22│ N2     │    2.6    │    3.4    │            │            │    0    │  2642   │       │
+│ 23│ N3     │    286    │     6     │            │            │    0    │  2642   │       │
+│ 24│ N4     │    58     │     5     │            │            │    0    │  2642   │       │
+│ 25│ offset │   92.2    │    3.4    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 286 ***
+ finished HV loading 
+*** start analysing channel 287 ***
+ finished HV loading 
+*** start analysing channel 288 ***
+ finished HV loading 
+*** start analysing channel 289 ***
+ finished HV loading 
+*** start analysing channel 290 ***
+ finished HV loading 
+*** start analysing channel 291 ***
+ finished HV loading 
+*** start analysing channel 292 ***
+ finished HV loading 
+*** start analysing channel 293 ***
+ finished HV loading 
+*** start analysing channel 294 ***
+ finished HV loading 
+*** start analysing channel 295 ***
+ finished HV loading 
+*** start analysing channel 296 ***
+ finished HV loading 
+*** start analysing channel 297 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   1.61    │   0.19    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   3.68    │   0.22    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │   4.98    │   0.07    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    3.1    │    0.6    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.50    │   0.05    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.74    │   0.10    │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   1.11    │   0.17    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.00e-3 │  0.12e-3  │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.007   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.501   │   0.011   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │  107.24   │   0.26    │            │            │ 89.9891 │ 109.989 │       │
+│ 11│ mu1    │   106.1   │    0.5    │            │            │ 96.8929 │ 116.893 │       │
+│ 12│ mu2    │   120.4   │    2.8    │            │            │ 109.51  │ 129.51  │       │
+│ 13│ mu3    │   142.0   │    0.6    │            │            │ 131.406 │ 151.406 │       │
+│ 14│ mu4    │   176.3   │    0.9    │            │            │ 159.012 │ 179.012 │       │
+│ 15│ sig0   │   4.53    │   0.16    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   6.59    │   0.18    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │  9.9994   │  0.0023   │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.99    │   0.08    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.999   │   0.006   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.63e3   │  0.07e3   │            │            │    0    │  2859   │       │
+│ 21│ N1     │  1.10e3   │  0.06e3   │            │            │    0    │  2859   │       │
+│ 22│ N2     │    83     │    24     │            │            │    0    │  2859   │       │
+│ 23│ N3     │    195    │    10     │            │            │    0    │  2859   │       │
+│ 24│ N4     │    44     │     5     │            │            │    0    │  2859   │       │
+│ 25│ offset │   81.4    │    3.4    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 298 ***
+ finished HV loading 
+*** start analysing channel 299 ***
+ finished HV loading 
+*** start analysing channel 300 ***
+ finished HV loading 
+*** start analysing channel 301 ***
+ finished HV loading 
+*** start analysing channel 302 ***
+ finished HV loading 
+*** start analysing channel 303 ***
+ finished HV loading 
+*** start analysing channel 304 ***
+ finished HV loading 
+*** start analysing channel 305 ***
+ finished HV loading 
+*** start analysing channel 306 ***
+ finished HV loading 
+*** start analysing channel 307 ***
+ finished HV loading 
+*** start analysing channel 308 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │    4.1    │    0.7    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │    4.2    │    1.0    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    3.4    │    3.0    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    2.0    │    0.6    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │    0.9    │    0.4    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.503   │   0.008   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   0.835   │   0.030   │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.03e-3 │  0.20e-3  │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.009   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.013   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   90.4    │    0.5    │            │            │ 86.5987 │ 106.599 │       │
+│ 11│ mu1    │  102.61   │   0.05    │            │            │ 93.2683 │ 113.268 │       │
+│ 12│ mu2    │    120    │     4     │            │            │ 105.457 │ 125.457 │       │
+│ 13│ mu3    │   133.5   │    0.6    │            │            │ 126.611 │ 146.611 │       │
+│ 14│ mu4    │   156.2   │    1.3    │            │            │ 153.282 │ 173.282 │       │
+│ 15│ sig0   │    2.5    │    0.4    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   5.07    │   0.07    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │   9.996   │   0.023   │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.99    │   0.07    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.99    │   0.22    │            │            │  0.02   │   10    │       │
+│ 20│ N0     │    127    │    21     │            │            │    0    │  3792   │       │
+│ 21│ N1     │  3.514e3  │  0.025e3  │            │            │    0    │  3792   │       │
+│ 22│ N2     │    30     │    20     │            │            │    0    │  3792   │       │
+│ 23│ N3     │    227    │    14     │            │            │    0    │  3792   │       │
+│ 24│ N4     │    40     │     6     │            │            │    0    │  3792   │       │
+│ 25│ offset │   121.5   │    3.0    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 309 ***
+ finished HV loading 
+*** start analysing channel 310 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   4.39    │   0.22    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   2.31    │   0.25    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    2.0    │    1.2    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │   3.61    │   0.35    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.521   │   0.021   │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │ 501.4e-3  │  1.0e-3   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   0.61    │   0.07    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.2e-3  │  0.7e-3   │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.008   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.502   │   0.007   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   102.7   │    0.5    │            │            │ 89.6339 │ 109.634 │       │
+│ 11│ mu1    │   106.2   │    0.2    │            │            │ 96.5131 │ 116.513 │       │
+│ 12│ mu2    │   110.2   │    0.4    │            │            │ 109.085 │ 129.085 │       │
+│ 13│ mu3    │   141.5   │    0.4    │            │            │ 130.904 │ 150.904 │       │
+│ 14│ mu4    │  178.41   │   0.10    │            │            │ 158.412 │ 178.412 │       │
+│ 15│ sig0   │   5.60    │   0.23    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   3.71    │   0.19    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │   1.85    │   0.20    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.92    │   0.15    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │  10.000   │   0.004   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.15e3   │  0.06e3   │            │            │    0    │  3489   │       │
+│ 21│ N1     │  2.45e3   │  0.06e3   │            │            │    0    │  3489   │       │
+│ 22│ N2     │  0.54e3   │  0.12e3   │            │            │    0    │  3489   │       │
+│ 23│ N3     │    242    │     8     │            │            │    0    │  3489   │       │
+│ 24│ N4     │    46     │     5     │            │            │    0    │  3489   │       │
+│ 25│ offset │   66.6    │    3.3    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 311 ***
+ finished HV loading 
+*** start analysing channel 312 ***
+ finished HV loading 
+*** start analysing channel 313 ***
+ finished HV loading 
+*** start analysing channel 314 ***
+ finished HV loading 
+*** start analysing channel 315 ***
+ finished HV loading 
+*** start analysing channel 316 ***
+ finished HV loading 
+*** start analysing channel 317 ***
+ finished HV loading 
+*** start analysing channel 318 ***
+ finished HV loading 
+*** start analysing channel 319 ***
+ finished HV loading 
+*** start analysing channel 320 ***
+ finished HV loading 
+*** start analysing channel 321 ***
+ finished HV loading 
+*** start analysing channel 322 ***
+ finished HV loading 
+*** start analysing channel 323 ***
+ finished HV loading 
+*** start analysing channel 324 ***
+ finished HV loading 
+*** start analysing channel 325 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │    1.8    │    0.4    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   3.84    │   0.28    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │   4.78    │   0.29    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    2.6    │    0.7    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.50    │   0.15    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.507   │   0.019   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   3.23    │   0.28    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │   0.500   │   0.011   │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.50    │   0.01    │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.013   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │  103.75   │   0.30    │            │            │ 86.5987 │ 106.599 │       │
+│ 11│ mu1    │  102.04   │   0.30    │            │            │ 93.2683 │ 113.268 │       │
+│ 12│ mu2    │   116.6   │    2.3    │            │            │ 105.457 │ 125.457 │       │
+│ 13│ mu3    │   139.0   │    0.7    │            │            │ 126.611 │ 146.611 │       │
+│ 14│ mu4    │  173.28   │   0.23    │            │            │ 153.282 │ 173.282 │       │
+│ 15│ sig0   │   4.12    │   0.31    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   5.94    │   0.13    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │  10.0000  │  0.0026   │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   10.00   │   0.23    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │  10.000   │   0.009   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.35e3   │  0.20e3   │            │            │    0    │  2843   │       │
+│ 21│ N1     │  1.47e3   │  0.16e3   │            │            │    0    │  2843   │       │
+│ 22│ N2     │    130    │    60     │            │            │    0    │  2843   │       │
+│ 23│ N3     │    167    │    16     │            │            │    0    │  2843   │       │
+│ 24│ N4     │    40     │     5     │            │            │    0    │  2843   │       │
+│ 25│ offset │   88.2    │    3.3    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 326 ***
+ finished HV loading 
+*** start analysing channel 327 ***
+ finished HV loading 
+*** start analysing channel 328 ***
+ finished HV loading 
+*** start analysing channel 329 ***
+ finished HV loading 
+*** start analysing channel 330 ***
+ finished HV loading 
+*** start analysing channel 331 ***
+ finished HV loading 
+*** start analysing channel 332 ***
+ finished HV loading 
+*** start analysing channel 333 ***
+ finished HV loading 
+*** start analysing channel 334 ***
+ finished HV loading 
+*** start analysing channel 335 ***
+ finished HV loading 
+*** start analysing channel 336 ***
+ finished HV loading 
+*** start analysing channel 337 ***
+ finished HV loading 
+*** start analysing channel 338 ***
+ finished HV loading 
+*** start analysing channel 339 ***
+ finished HV loading 
+*** start analysing channel 340 ***
+ finished HV loading 
+*** start analysing channel 341 ***
+ finished HV loading 
+*** start analysing channel 342 ***
+ finished HV loading 
+*** start analysing channel 343 ***
+ finished HV loading 
+*** start analysing channel 344 ***
+ finished HV loading 
+*** start analysing channel 345 ***
+ finished HV loading 
+*** start analysing channel 346 ***
+ finished HV loading 
+*** start analysing channel 347 ***
+ finished HV loading 
+*** start analysing channel 348 ***
+ finished HV loading 
+*** start analysing channel 349 ***
+ finished HV loading 
+*** start analysing channel 350 ***
+ finished HV loading 
+*** start analysing channel 351 ***
+ finished HV loading 
+*** start analysing channel 352 ***
+ finished HV loading 
+*** start analysing channel 353 ***
+ finished HV loading 
+*** start analysing channel 354 ***
+ finished HV loading 
+*** start analysing channel 355 ***
+ finished HV loading 
+*** start analysing channel 356 ***
+ finished HV loading 
+*** start analysing channel 357 ***
+ finished HV loading 
+*** start analysing channel 358 ***
+ finished HV loading 
+*** start analysing channel 359 ***
+ finished HV loading 
+*** start analysing channel 360 ***
+ finished HV loading 
+*** start analysing channel 361 ***
+ finished HV loading 
+*** start analysing channel 362 ***
+ finished HV loading 
+*** start analysing channel 363 ***
+ finished HV loading 
+*** start analysing channel 364 ***
+ finished HV loading 
+*** start analysing channel 365 ***
+ finished HV loading 
+*** start analysing channel 366 ***
+ finished HV loading 
+*** start analysing channel 367 ***
+ finished HV loading 
+*** start analysing channel 368 ***
+ finished HV loading 
+*** start analysing channel 369 ***
+ finished HV loading 
+*** start analysing channel 370 ***
+ finished HV loading 
+*** start analysing channel 371 ***
+ finished HV loading 
+*** start analysing channel 372 ***
+ finished HV loading 
+*** start analysing channel 373 ***
+ finished HV loading 
+*** start analysing channel 374 ***
+ finished HV loading 
+*** start analysing channel 375 ***
+ finished HV loading 
+*** start analysing channel 376 ***
+ finished HV loading 
+*** start analysing channel 377 ***
+ finished HV loading 
+*** start analysing channel 378 ***
+ finished HV loading 
+*** start analysing channel 379 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   4.26    │   0.26    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   1.81    │   0.17    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    4.8    │    0.4    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │   1.03    │   0.21    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.64    │   0.25    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │  0.5025   │  0.0031   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   1.24    │   0.10    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.1e-3  │  0.5e-3   │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │ 500.0e-3  │  0.4e-3   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.009   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   109.2   │    0.4    │            │            │ 93.3668 │ 113.367 │       │
+│ 11│ mu1    │  111.70   │   0.19    │            │            │ 100.504 │ 120.504 │       │
+│ 12│ mu2    │   117.6   │    1.1    │            │            │ 113.547 │ 133.547 │       │
+│ 13│ mu3    │   148.0   │    0.4    │            │            │ 136.183 │ 156.183 │       │
+│ 14│ mu4    │  184.71   │   0.17    │            │            │ 164.722 │ 184.722 │       │
+│ 15│ sig0   │   6.46    │   0.23    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   4.34    │   0.24    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │    2.5    │    0.6    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │    8.5    │    0.6    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.992   │   0.027   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.03e3   │  0.10e3   │            │            │    0    │  2572   │       │
+│ 21│ N1     │  1.51e3   │  0.10e3   │            │            │    0    │  2572   │       │
+│ 22│ N2     │    220    │    90     │            │            │    0    │  2572   │       │
+│ 23│ N3     │    242    │    12     │            │            │    0    │  2572   │       │
+│ 24│ N4     │    54     │     8     │            │            │    0    │  2572   │       │
+│ 25│ offset │   53.4    │    3.0    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 380 ***
+ finished HV loading 
+*** start analysing channel 381 ***
+ finished HV loading 
+*** start analysing channel 382 ***
+ finished HV loading 
+*** start analysing channel 383 ***
+ finished HV loading 
+*** start analysing channel 384 ***
+ finished HV loading 
+*** start analysing channel 385 ***
+ finished HV loading 
+*** start analysing channel 386 ***
+ finished HV loading 
+*** start analysing channel 387 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │    2.4    │    0.5    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │    3.4    │    0.7    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    4.2    │    0.6    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    2.8    │    0.7    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.50    │   0.04    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.514   │   0.034   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   1.29    │   0.17    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.0e-3  │  0.5e-3   │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.015   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.018   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │  106.82   │   0.34    │            │            │ 90.4929 │ 110.493 │       │
+│ 11│ mu1    │  106.77   │   0.22    │            │            │ 97.4314 │ 117.431 │       │
+│ 12│ mu2    │   122.3   │    0.7    │            │            │ 110.112 │ 130.112 │       │
+│ 13│ mu3    │   141.4   │    0.5    │            │            │ 132.118 │ 152.118 │       │
+│ 14│ mu4    │  179.86   │   0.27    │            │            │ 159.864 │ 179.864 │       │
+│ 15│ sig0   │   3.72    │   0.32    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   6.65    │   0.11    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │    3.1    │    0.8    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   10.00   │   0.19    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.999   │   0.010   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.01e3   │  0.13e3   │            │            │    0    │  2637   │       │
+│ 21│ N1     │  1.59e3   │  0.13e3   │            │            │    0    │  2637   │       │
+│ 22│ N2     │    93     │    29     │            │            │    0    │  2637   │       │
+│ 23│ N3     │    243    │     8     │            │            │    0    │  2637   │       │
+│ 24│ N4     │    41     │     5     │            │            │    0    │  2637   │       │
+│ 25│ offset │   70.3    │    3.3    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 388 ***
+ finished HV loading 
+*** start analysing channel 389 ***
+ finished HV loading 
+*** start analysing channel 390 ***
+ finished HV loading 
+*** start analysing channel 391 ***
+ finished HV loading 
+*** start analysing channel 392 ***
+ finished HV loading 
+*** start analysing channel 393 ***
+ finished HV loading 
+*** start analysing channel 394 ***
+ finished HV loading 
+*** start analysing channel 395 ***
+ finished HV loading 
+*** start analysing channel 396 ***
+ finished HV loading 
+*** start analysing channel 397 ***
+ finished HV loading 
+*** start analysing channel 398 ***
+ finished HV loading 
+*** start analysing channel 399 ***
+ finished HV loading 
+*** start analysing channel 400 ***
+ finished HV loading 
+*** start analysing channel 401 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   3.54    │   0.28    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │    3.4    │    0.4    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    4.1    │    1.4    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │   0.97    │   0.15    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.57    │   0.14    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │ 500.0e-3  │  0.5e-3   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   2.72    │   0.24    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │   0.50    │   0.04    │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.009   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.005   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   102.7   │    0.7    │            │            │ 89.6339 │ 109.634 │       │
+│ 11│ mu1    │  105.57   │   0.22    │            │            │ 96.5131 │ 116.513 │       │
+│ 12│ mu2    │   111.2   │    0.4    │            │            │ 109.085 │ 129.085 │       │
+│ 13│ mu3    │   141.0   │    0.4    │            │            │ 130.904 │ 150.904 │       │
+│ 14│ mu4    │  178.41   │   0.07    │            │            │ 158.412 │ 178.412 │       │
+│ 15│ sig0   │   5.67    │   0.23    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │    3.4    │    0.2    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │    2.8    │    0.4    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.21    │   0.26    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │  10.000   │   0.006   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.07e3   │  0.14e3   │            │            │    0    │  2930   │       │
+│ 21│ N1     │  1.79e3   │  0.13e3   │            │            │    0    │  2930   │       │
+│ 22│ N2     │  0.84e3   │  0.13e3   │            │            │    0    │  2930   │       │
+│ 23│ N3     │    290    │    14     │            │            │    0    │  2930   │       │
+│ 24│ N4     │    63     │     6     │            │            │    0    │  2930   │       │
+│ 25│ offset │   66.6    │    3.3    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 402 ***
+ finished HV loading 
+*** start analysing channel 403 ***
+ finished HV loading 
+*** start analysing channel 404 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │    4.6    │    0.5    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   1.80    │   0.17    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    2.6    │    0.6    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    2.8    │    0.4    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.79    │   0.21    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │   0.54    │   0.05    │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   0.88    │   0.05    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.00e-3 │  0.13e-3  │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.50    │   0.01    │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.004   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │   103.5   │    0.7    │            │            │ 89.6339 │ 109.634 │       │
+│ 11│ mu1    │  107.25   │   0.11    │            │            │ 96.5131 │ 116.513 │       │
+│ 12│ mu2    │   128.2   │    3.0    │            │            │ 109.085 │ 129.085 │       │
+│ 13│ mu3    │  141.07   │   0.35    │            │            │ 130.904 │ 150.904 │       │
+│ 14│ mu4    │  178.41   │   0.08    │            │            │ 158.412 │ 178.412 │       │
+│ 15│ sig0   │   5.92    │   0.22    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   4.74    │   0.11    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │  9.9990   │  0.0032   │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │   9.98    │   0.25    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │  10.000   │   0.013   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.12e3   │  0.18e3   │            │            │    0    │  4371   │       │
+│ 21│ N1     │  3.35e3   │  0.20e3   │            │            │    0    │  4371   │       │
+│ 22│ N2     │     1     │    15     │            │            │    0    │  4371   │       │
+│ 23│ N3     │    324    │    14     │            │            │    0    │  4371   │       │
+│ 24│ N4     │    73     │     7     │            │            │    0    │  4371   │       │
+│ 25│ offset │    73     │     4     │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 405 ***
+ finished HV loading 
+*** start analysing channel 406 ***
+ finished HV loading 
+*** start analysing channel 407 ***
+ finished HV loading 
+*** start analysing channel 408 ***
+ finished HV loading 
+*** start analysing channel 409 ***
+ finished HV loading 
+*** start analysing channel 410 ***
+ finished HV loading 
+*** start analysing channel 411 ***
+ finished HV loading 
+*** start analysing channel 412 ***
+ finished HV loading 
+*** start analysing channel 413 ***
+ finished HV loading 
+*** start analysing channel 414 ***
+ finished HV loading 
+*** start analysing channel 415 ***
+ finished HV loading 
+*** start analysing channel 416 ***
+ finished HV loading 
+*** start analysing channel 417 ***
+ finished HV loading 
+*** start analysing channel 418 ***
+ finished HV loading 
+*** start analysing channel 419 ***
+ finished HV loading 
+*** start analysing channel 420 ***
+ finished HV loading 
+*** start analysing channel 421 ***
+ finished HV loading 
+*** start analysing channel 422 ***
+ finished HV loading 
+*** start analysing channel 423 ***
+ finished HV loading 
+*** start analysing channel 424 ***
+ finished HV loading 
+*** start analysing channel 425 ***
+ finished HV loading 
+*** start analysing channel 426 ***
+ finished HV loading 
+*** start analysing channel 427 ***
+ finished HV loading 
+*** start analysing channel 428 ***
+ finished HV loading 
+*** start analysing channel 429 ***
+ finished HV loading 
+*** start analysing channel 430 ***
+ finished HV loading 
+*** start analysing channel 431 ***
+ finished HV loading 
+*** start analysing channel 432 ***
+ finished HV loading 
+*** start analysing channel 433 ***
+ finished HV loading 
+*** start analysing channel 434 ***
+ finished HV loading 
+*** start analysing channel 435 ***
+ finished HV loading 
+*** start analysing channel 436 ***
+ finished HV loading 
+*** start analysing channel 437 ***
+ finished HV loading 
+*** start analysing channel 438 ***
+ finished HV loading 
+*** start analysing channel 439 ***
+ finished HV loading 
+*** start analysing channel 440 ***
+ finished HV loading 
+*** start analysing channel 441 ***
+ finished HV loading 
+*** start analysing channel 442 ***
+ finished HV loading 
+*** start analysing channel 443 ***
+ finished HV loading 
+*** start analysing channel 444 ***
+ finished HV loading 
+*** start analysing channel 445 ***
+ finished HV loading 
+*** start analysing channel 446 ***
+ finished HV loading 
+*** start analysing channel 447 ***
+ finished HV loading 
+*** start analysing channel 448 ***
+ finished HV loading 
+*** start analysing channel 449 ***
+ finished HV loading 
+*** start analysing channel 450 ***
+ finished HV loading 
+*** start analysing channel 451 ***
+ finished HV loading 
+*** start analysing channel 452 ***
+ finished HV loading 
+*** start analysing channel 453 ***
+ finished HV loading 
+*** start analysing channel 454 ***
+ finished HV loading 
+*** start analysing channel 455 ***
+ finished HV loading 
+*** start analysing channel 456 ***
+ finished HV loading 
+*** start analysing channel 457 ***
+ finished HV loading 
+*** start analysing channel 458 ***
+ finished HV loading 
+*** start analysing channel 459 ***
+ finished HV loading 
+*** start analysing channel 460 ***
+ finished HV loading 
+*** start analysing channel 461 ***
+ finished HV loading 
+*** start analysing channel 462 ***
+ finished HV loading 
+*** start analysing channel 463 ***
+ finished HV loading 
+*** start analysing channel 464 ***
+ finished HV loading 
+*** start analysing channel 465 ***
+ finished HV loading 
+*** start analysing channel 466 ***
+ finished HV loading 
+*** start analysing channel 467 ***
+ finished HV loading 
+*** start analysing channel 468 ***
+ finished HV loading 
+*** start analysing channel 469 ***
+ finished HV loading 
+*** start analysing channel 470 ***
+ finished HV loading 
+*** start analysing channel 471 ***
+ finished HV loading 
+*** start analysing channel 472 ***
+ finished HV loading 
+*** start analysing channel 473 ***
+ finished HV loading 
+*** start analysing channel 474 ***
+ finished HV loading 
+*** start analysing channel 475 ***
+ finished HV loading 
+*** start analysing channel 476 ***
+ finished HV loading 
+*** start analysing channel 477 ***
+ finished HV loading 
+*** start analysing channel 478 ***
+ finished HV loading 
+*** start analysing channel 479 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │    2.0    │    0.4    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   3.86    │   0.11    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │   4.55    │   0.26    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │   2.19    │   0.21    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.94    │   0.25    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │  0.5028   │  0.0024   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   4.52    │   0.15    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.00e-3 │  0.14e-3  │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.77    │   0.22    │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.500   │   0.015   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │  103.80   │   0.26    │            │            │ 86.7925 │ 106.792 │       │
+│ 11│ mu1    │  102.62   │   0.25    │            │            │ 93.4755 │ 113.475 │       │
+│ 12│ mu2    │   121.0   │    2.3    │            │            │ 105.689 │ 125.689 │       │
+│ 13│ mu3    │   138.2   │    0.5    │            │            │ 126.885 │ 146.885 │       │
+│ 14│ mu4    │   162.1   │    1.7    │            │            │ 153.609 │ 173.609 │       │
+│ 15│ sig0   │   3.80    │   0.21    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   6.11    │   0.13    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │  9.9995   │  0.0026   │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │    6.6    │    0.7    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │   9.96    │   0.10    │            │            │  0.02   │   10    │       │
+│ 20│ N0     │  1.06e3   │  0.12e3   │            │            │    0    │  2313   │       │
+│ 21│ N1     │  1.19e3   │  0.09e3   │            │            │    0    │  2313   │       │
+│ 22│ N2     │    139    │    27     │            │            │    0    │  2313   │       │
+│ 23│ N3     │    153    │    11     │            │            │    0    │  2313   │       │
+│ 24│ N4     │    82     │    13     │            │            │    0    │  2313   │       │
+│ 25│ offset │   89.4    │    3.0    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+*** start analysing channel 480 ***
+ finished HV loading 
+*** start analysing channel 481 ***
+ finished HV loading 
+*** start analysing channel 482 ***
+ finished HV loading 
+*** start analysing channel 483 ***
+ finished HV loading 
+*** start analysing channel 484 ***
+ finished HV loading 
+*** start analysing channel 485 ***
+ finished HV loading 
+*** start analysing channel 486 ***
+ finished HV loading 
+*** start analysing channel 487 ***
+ finished HV loading 
+*** start analysing channel 488 ***
+ finished HV loading 
+*** start analysing channel 489 ***
+ finished HV loading 
+*** start analysing channel 490 ***
+ finished HV loading 
+*** start analysing channel 491 ***
+ finished HV loading 
+*** start analysing channel 492 ***
+ finished HV loading 
+*** start analysing channel 493 ***
+ finished HV loading 
+┌───┬────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name   │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ kl0    │   1.36    │   0.12    │            │            │   0.5   │    5    │       │
+│ 1 │ kl1    │   3.88    │   0.14    │            │            │   0.5   │    5    │       │
+│ 2 │ kl2    │    3.6    │    0.4    │            │            │   0.5   │    5    │       │
+│ 3 │ kl3    │    1.4    │    0.4    │            │            │   0.5   │    5    │       │
+│ 4 │ kl4    │   0.50    │   0.14    │            │            │   0.5   │    5    │       │
+│ 5 │ kr0    │ 500.1e-3  │  0.4e-3   │            │            │   0.5   │    5    │       │
+│ 6 │ kr1    │   3.98    │   0.18    │            │            │   0.5   │    5    │       │
+│ 7 │ kr2    │ 500.22e-3 │  0.35e-3  │            │            │   0.5   │    5    │       │
+│ 8 │ kr3    │   0.500   │   0.028   │            │            │   0.5   │    5    │       │
+│ 9 │ kr4    │   0.501   │   0.013   │            │            │   0.5   │    5    │       │
+│ 10│ mu0    │  105.08   │   0.32    │            │            │ 86.5987 │ 106.599 │       │
+│ 11│ mu1    │  103.32   │   0.07    │            │            │ 93.2683 │ 113.268 │       │
+│ 12│ mu2    │   105.9   │    0.6    │            │            │ 105.457 │ 125.457 │       │
+│ 13│ mu3    │   140.4   │    0.6    │            │            │ 126.611 │ 146.611 │       │
+│ 14│ mu4    │   172.4   │    0.8    │            │            │ 153.282 │ 173.282 │       │
+│ 15│ sig0   │   8.47    │   0.14    │            │            │  0.02   │   10    │       │
+│ 16│ sig1   │   5.03    │   0.08    │            │            │  0.02   │   10    │       │
+│ 17│ sig2   │    7.8    │    0.5    │            │            │  0.02   │   10    │       │
+│ 18│ sig3   │    7.5    │    0.6    │            │            │  0.02   │   10    │       │
+│ 19│ sig4   │  10.000   │   0.007   │            │            │  0.02   │   10    │       │
+│ 20│ N0     │     2     │     4     │            │            │    0    │  1821   │       │
+│ 21│ N1     │  1.20e3   │  0.07e3   │            │            │    0    │  1821   │       │
+│ 22│ N2     │    540    │    50     │            │            │    0    │  1821   │       │
+│ 23│ N3     │    132    │     8     │            │            │    0    │  1821   │       │
+│ 24│ N4     │    40     │     6     │            │            │    0    │  1821   │       │
+│ 25│ offset │   93.2    │    3.5    │            │            │    0    │         │       │
+└───┴────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+
+Reached end of script!
+Finished with exit code 0

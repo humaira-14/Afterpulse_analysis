@@ -1,0 +1,48 @@
+INFO:    Converting SIF file to temporary sandbox...
+WARNING: While bind mounting '/project:/project': destination is already in the mount point list
+/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/xgboost/core.py:265: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc 2.28+) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s1_width.S1Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s2_width.S2Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s2_width.S2Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s1_width.S1Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s1_single_scatter.S1SingleScatter'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s2_width.S2Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s1_width.S1Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+/project2/lgrandi/xenonnt/software/cutax/v2.3.1/cutax/cut_lists/science.py:28: UserWarning: Removing cut <class 'cutax.cuts.s2_width.S2Width'>
+  warnings.warn(f"Removing cut {cut}", UserWarning)
+Traceback (most recent call last):
+  File "/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py", line 752, in <module>
+    main()
+  File "/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py", line 400, in main
+    data_array = st.get_array(run_ids,
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax/context.py", line 1890, in get_array
+    results = [x.data for x in source]
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax/context.py", line 1890, in <listcomp>
+    results = [x.data for x in source]
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax/context.py", line 1672, in get_iter
+    components = self.get_components(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/straxen/config/check_global_version.py", line 15, in wrapper
+    return func(self, run_id=run_id, targets=targets, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/straxen/config/check_superruns.py", line 15, in wrapper
+    return func(self, run_id=run_id, targets=targets, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax/context.py", line 1396, in get_components
+    check_cache(target_i)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_el7.2025.07.2/lib/python3.11/site-packages/strax/context.py", line 1313, in check_cache
+    raise strax.DataNotAvailable(
+strax.storage.common.DataNotAvailable: afterpulses for 077036 not found in any storage, and your context specifies it cannot be created.
+INFO:    Cleaning up image...

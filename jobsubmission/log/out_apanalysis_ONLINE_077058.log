@@ -1,0 +1,13 @@
+loading singularity module
+starting execution
+Host midway3-0022.rcc.local
+ module version                                                                             path  git
+ python  3.9.19                         /opt/XENONnT/anaconda/envs/XENONnT_2024.04.1/bin/python3 None
+  strax   1.6.2   /opt/XENONnT/anaconda/envs/XENONnT_2024.04.1/lib/python3.9/site-packages/strax None
+straxen   2.2.1 /opt/XENONnT/anaconda/envs/XENONnT_2024.04.1/lib/python3.9/site-packages/straxen None
+  cutax  1.18.0                               /dali/lgrandi/xenonnt/software/cutax/v1.18.0/cutax None
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes, so we will add the following rucio local path: /project/lgrandi/rucio/
+Data outpath for run 077058: /home/hnazneen/copy/minimal/data_ONLINE/20251103_run077058/
+Results outpath for run 077058: /home/hnazneen/copy/minimal/results_ONLINE/20251103_run077058/
+Outpath /home/hnazneen/copy/minimal/data_ONLINE/20251103_run077058/ already exists! Stopping to avoid overwriting
+Done!

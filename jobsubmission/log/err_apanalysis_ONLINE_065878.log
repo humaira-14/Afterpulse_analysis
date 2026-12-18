@@ -1,0 +1,85 @@
+WARNING: While bind mounting '/project:/project': destination is already in the mount point list
+/opt/XENONnT/anaconda/envs/XENONnT_development/lib/python3.9/site-packages/straxen/config/preprocessors.py:16: UserWarning: From straxen version 2.1.0 onward, URLConfig parameterswill be sorted alphabetically before being passed to the plugins, this will change the lineage hash for non-sorted URLs. To load data processed with non-sorted URLs, you will need to use an older version.
+  warnings.warn(
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: divide by zero encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: invalid value encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: divide by zero encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: invalid value encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: divide by zero encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: overflow encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: invalid value encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/apfunctions.py:343: RuntimeWarning: invalid value encountered in divide
+  return np.sum( (ydata - gaus(xdata, mu, sig, N)) **2 / gaus(xdata, mu, sig, N))
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: divide by zero encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:178: RuntimeWarning: invalid value encountered in divide
+  ap = Nap/PE * 100 # in percent
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:722: RuntimeWarning: invalid value encountered in divide
+  ap_spe_rate[ch] = np.sum(hist2d[0][:int(threshold/ystep)+1,1:])/PE * 100
+/project/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py:723: RuntimeWarning: invalid value encountered in divide
+  ap_tot_rate[ch] = np.sum(hist2d[0][int(threshold/ystep):,1:])/PE * 100

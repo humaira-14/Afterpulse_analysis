@@ -1,0 +1,83 @@
+INFO:    Converting SIF file to temporary sandbox...
+WARNING: While bind mounting '/project:/project': destination is already in the mount point list
+*** Detector definition message ***
+You are currently using the default XENON10 template detector.
+
+/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/straxen/url_config.py:743: UserWarning: From straxen version 2.1.0 onward, URLConfig parameterswill be sorted alphabetically before being passed to the plugins, this will change the lineage hash for non-sorted URLs. To load data processed with non-sorted URLs, you will need to use an older version.
+  warnings.warn(
+[31;1m2026-01-07 06:51:06,039	ERROR	given client cert (/home/hnazneen/copy/minimal/$X509_USER_PROXY) doesn't exist[0m
+ERROR:baseclient:given client cert (/home/hnazneen/copy/minimal/$X509_USER_PROXY) doesn't exist
+Traceback (most recent call last):
+  File "/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py", line 752, in <module>
+    main()
+  File "/home/hnazneen/copy/minimal/scripts/afterpulse_analysis.py", line 400, in main
+    data_array = st.get_array(run_ids,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 1604, in get_array
+    results = [x.data for x in source]
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 1604, in <listcomp>
+    results = [x.data for x in source]
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 1408, in get_iter
+    components = self.get_components(
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 1133, in get_components
+    check_cache(target_i)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 965, in check_cache
+    loader = self._get_partial_loader_for(
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/context.py", line 910, in _get_partial_loader_for
+    sf.find(key, **self._find_options)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/straxen/storage/rucio_remote.py", line 81, in find
+    return super().find(key, write, check_broken, **kwargs)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/strax/storage/common.py", line 295, in find
+    backend_name, backend_key = self._find(
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/straxen/storage/rucio_remote.py", line 71, in _find
+    rules = admix.rucio.list_rules(did, state="OK")
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/admix/clients.py", line 42, in wrapped
+    _init_clients()
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/admix/clients.py", line 30, in _init_clients
+    rucio_client = Client()
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/client.py", line 84, in __init__
+    super(Client, self).__init__(rucio_host=rucio_host, auth_host=auth_host, account=account, ca_cert=ca_cert, auth_type=auth_type, creds=creds, timeout=timeout, user_agent=user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/accountclient.py", line 51, in __init__
+    super(AccountClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/accountlimitclient.py", line 46, in __init__
+    super(AccountLimitClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/metaclient.py", line 46, in __init__
+    super(MetaClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/pingclient.py", line 36, in __init__
+    super(PingClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/replicaclient.py", line 49, in __init__
+    super(ReplicaClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/requestclient.py", line 37, in __init__
+    super(RequestClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/rseclient.py", line 47, in __init__
+    super(RSEClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/scopeclient.py", line 47, in __init__
+    super(ScopeClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/didclient.py", line 58, in __init__
+    super(DIDClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/ruleclient.py", line 45, in __init__
+    super(RuleClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, dq2_wrapper, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/subscriptionclient.py", line 40, in __init__
+    super(SubscriptionClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/lockclient.py", line 44, in __init__
+    super(LockClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/configclient.py", line 45, in __init__
+    super(ConfigClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/touchclient.py", line 42, in __init__
+    super(TouchClient, self).__init__(rucio_host, auth_host, account, ca_cert, auth_type, creds, timeout, user_agent, vo=vo)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/importclient.py", line 35, in __init__
+    super(ImportClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/exportclient.py", line 35, in __init__
+    super(ExportClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/credentialclient.py", line 35, in __init__
+    super(CredentialClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/diracclient.py", line 39, in __init__
+    super(DiracClient, self).__init__(rucio_host, auth_host, account, ca_cert,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/baseclient.py", line 300, in __init__
+    self.__authenticate()
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/baseclient.py", line 973, in __authenticate
+    self.__get_token()
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2024.01.1/lib/python3.9/site-packages/rucio_clients-1.23.14-py3.9.egg/rucio/client/baseclient.py", line 866, in __get_token
+    raise CannotAuthenticate('x509 authentication failed for account=%s with identity=%s' % (self.account,
+rucio.common.exception.CannotAuthenticate: Cannot authenticate.
+Details: x509 authentication failed for account=xenon-analysis with identity={'client_proxy': '/home/hnazneen/copy/minimal/$X509_USER_PROXY'}
+INFO:    Cleaning up image...

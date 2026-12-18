@@ -1,0 +1,116 @@
+Run IDs: 077254 077362 077373 077384 077396 077428 077474 077494 077574 077648 077701 077731 077989 078153 078397 078694 078817 079753 080199 080442 080856 081156 081724 082385 083012 083025
+You specified _auto_append_rucio_local=True and you are not on dali compute nodes, so we will add the following rucio local path: /project/lgrandi/rucio/
+Received token, the token is valid for 3 hrs.
+ from 01.12. 14:30:23 UTC
+ till 01.12. 17:30:23 UTC
+We will automatically refresh the token for you :). Have a nice day and a fruitful analysis!
+Starting run_metadata for 077254
+Finished run_metadata
+Run start date: 20251222
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077254.npy
+Starting run_metadata for 077362
+Finished run_metadata
+Run start date: 20260106
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077362.npy
+Starting run_metadata for 077373
+Finished run_metadata
+Run start date: 20260109
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077373.npy
+Starting run_metadata for 077384
+Finished run_metadata
+Run start date: 20260112
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077384.npy
+Starting run_metadata for 077396
+Finished run_metadata
+Run start date: 20260115
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077396.npy
+Starting run_metadata for 077428
+Finished run_metadata
+Run start date: 20260119
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077428.npy
+Starting run_metadata for 077474
+Finished run_metadata
+Run start date: 20260122
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077474.npy
+Starting run_metadata for 077494
+Finished run_metadata
+Run start date: 20260126
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077494.npy
+Starting run_metadata for 077574
+Finished run_metadata
+Run start date: 20260129
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077574.npy
+Starting run_metadata for 077648
+Finished run_metadata
+Run start date: 20260203
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077648.npy
+Starting run_metadata for 077701
+Finished run_metadata
+Run start date: 20260206
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077701.npy
+Starting run_metadata for 077731
+Finished run_metadata
+Run start date: 20260209
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077731.npy
+Starting run_metadata for 077989
+Finished run_metadata
+Run start date: 20260301
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_077989.npy
+Starting run_metadata for 078153
+Finished run_metadata
+Run start date: 20260306
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_078153.npy
+Starting run_metadata for 078397
+Finished run_metadata
+Run start date: 20260318
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_078397.npy
+Starting run_metadata for 078694
+Finished run_metadata
+Run start date: 20260401
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_078694.npy
+Starting run_metadata for 078817
+Finished run_metadata
+Run start date: 20260410
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_078817.npy
+Starting run_metadata for 079753
+Finished run_metadata
+Run start date: 20260504
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_079753.npy
+Starting run_metadata for 080199
+Finished run_metadata
+Run start date: 20260512
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_080199.npy
+Starting run_metadata for 080442
+Finished run_metadata
+Run start date: 20260518
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_080442.npy
+Starting run_metadata for 080856
+Finished run_metadata
+Run start date: 20260522
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_080856.npy
+Starting run_metadata for 081156
+Finished run_metadata
+Run start date: 20260528
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_081156.npy
+Starting run_metadata for 081724
+Finished run_metadata
+Run start date: 20260605
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_081724.npy
+Starting run_metadata for 082385
+Finished run_metadata
+Run start date: 20260614
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_082385.npy
+Starting run_metadata for 083012
+Finished run_metadata
+Run start date: 20260623
+Your token will expire in less than 30 min please get first a new one:
+Received token, the token is valid for 3 hrs.
+ from 01.12. 17:00:24 UTC
+ till 01.12. 20:00:24 UTC
+We will automatically refresh the token for you :). Have a nice day and a fruitful analysis!
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_083012.npy
+Starting run_metadata for 083025
+Finished run_metadata
+Run start date: 20260623
+Saved HV array to /home/hnazneen/copy/minimal/HV_files/hv_values_083025.npy
+Finished with exit code 0

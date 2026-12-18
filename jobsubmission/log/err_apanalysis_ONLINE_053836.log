@@ -1,0 +1,18 @@
+/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/straxen/url_config.py:711: UserWarning: From straxen version 2.1.0 onward, URLConfig parameterswill be sorted alphabetically before being passed to the plugins, this will change the lineage hash for non-sorted URLs. To load data processed with non-sorted URLs, you will need to use an older version.
+  warnings.warn("From straxen version 2.1.0 onward, URLConfig parameters"
+Traceback (most recent call last):
+  File "/project2/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py", line 746, in <module>
+    main()
+  File "/project2/lgrandi/flehmke/afterpulses/scripts/afterpulse_analysis.py", line 398, in main
+    data_array = st.get_array(run_ids,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax/context.py", line 1443, in get_array
+    results = [x.data for x in source]
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax/context.py", line 1443, in <listcomp>
+    results = [x.data for x in source]
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax/context.py", line 1266, in get_iter
+    components = self.get_components(run_id,
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax/context.py", line 1008, in get_components
+    check_cache(target_i)
+  File "/opt/XENONnT/anaconda/envs/XENONnT_2023.07.1/lib/python3.9/site-packages/strax/context.py", line 921, in check_cache
+    raise strax.DataNotAvailable(
+strax.storage.common.DataNotAvailable: afterpulses for 053836 not found in any storage, and your context specifies it cannot be created.
